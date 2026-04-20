@@ -1,0 +1,11 @@
+country_code,country_name,rating,risk_weight,risk_tier,region,is_sanctioned
+US,United States,AAA,0.0,1,North America,False
+CA,Canada,AAA,0.0,1,North America,False
+FR,France,AA,0.2,2,Europe,False
+LU,Luxembourg,AAA,0.0,1,Europe,False
+GB,United Kingdom,AA,0.2,2,Europe,False
+DE,Germany,AAA,0.0,1,Europe,False
+CH,Switzerland,AAA,0.0,1,Europe,False
+CN,China,A,0.5,3,Asia,False
+JP,Japan,A,0.5,3,Asia,False
+SG,Singapore,AAA,0.0,1,Asia,False
