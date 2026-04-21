@@ -1,0 +1,12 @@
+country_risk:
+  outputs:
+    dev:
+      type: postgres
+      threads: 4
+      host: riskmanagement-db.postgres.database.azure.com
+      port: 5432
+      user: lyt
+      pass: Luyt1113@596875
+      dbname: postgres
+      schema: staging
+  target: dev
